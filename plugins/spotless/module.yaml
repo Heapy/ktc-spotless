@@ -1,0 +1,9 @@
+product: jvm/amper-plugin
+description: Spotless formatting steps for Kotlin Toolchain.
+pluginInfo:
+  id: spotless
+  settingsClass: io.heapy.ktc.plugins.spotless.SpotlessSettings
+dependencies:
+  - com.diffplug.spotless:spotless-lib:4.10.4
+  # Spotless uses SLF4J but does not publish it as a runtime dependency.
+  - org.slf4j:slf4j-simple:2.0.20: runtime-only

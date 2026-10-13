@@ -1,0 +1,11 @@
+product: jvm/lib
+plugins:
+  spotless:
+    enabled: true
+    formats:
+      kotlin:
+        includes: ['src/**/*.kt']
+        licenseHeaderFile: license-header.txt
+      misc:
+        includes: ['**/*.md', '**/*.yaml']
+        spacesPerTab: 2

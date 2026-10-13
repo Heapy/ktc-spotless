@@ -1,0 +1,5 @@
+schemaVersion: 1
+plugins:
+  spotless:
+    module: plugins/spotless
+    licenseFiles: [LICENSE]

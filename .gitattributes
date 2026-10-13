@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+# The trailing blank line is part of the license-header fixture.
+example/license-header.txt whitespace=-blank-at-eof

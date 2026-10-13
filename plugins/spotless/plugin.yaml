@@ -1,0 +1,13 @@
+tasks:
+  spotlessCheck:
+    action: !io.heapy.ktc.plugins.spotless.checkSources
+      moduleDir: ${module.rootDir}
+      settings: ${pluginSettings}
+  spotlessApply:
+    action: !io.heapy.ktc.plugins.spotless.applyFormatting
+      moduleDir: ${module.rootDir}
+      settings: ${pluginSettings}
+checks:
+  - spotlessCheck
+commands:
+  - spotlessApply
