@@ -1,7 +1,7 @@
 # ktc-spotless
 
 [Spotless](https://github.com/diffplug/spotless) formatting steps for **Kotlin Toolchain 0.13.0**,
-using `com.diffplug.spotless:spotless-lib:4.10.4` directly. No Gradle installation is needed.
+using `com.diffplug.spotless:spotless-lib:4.11.0` directly. No Gradle installation is needed.
 
 ## Install and configure
 

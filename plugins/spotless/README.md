@@ -6,6 +6,6 @@ an optional `licenseHeaderFile` / `licenseHeaderDelimiter`, `trimTrailingWhitesp
 `leadingTabsToSpaces`, `spacesPerTab`, `endWithNewline` and `lineEndings`.
 
 `./kotlin check spotlessCheck` checks without writing; `./kotlin do spotlessApply`
-explicitly applies formatting. Uses the actual Spotless library, version 4.10.4.
+explicitly applies formatting. Uses the actual Spotless library, version 4.11.0.
 
 See https://github.com/Heapy/ktc-spotless for complete configuration and boundaries.
