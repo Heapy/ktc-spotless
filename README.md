@@ -1,6 +1,6 @@
 # ktc-spotless
 
-[Spotless](https://github.com/diffplug/spotless) formatting steps for **Kotlin Toolchain 0.13.0**,
+[Spotless](https://github.com/diffplug/spotless) formatting steps for **Kotlin Toolchain 0.14.1**,
 using `com.diffplug.spotless:spotless-lib:4.11.0` directly. No Gradle installation is needed.
 
 ## Install and configure
@@ -92,7 +92,7 @@ can supply Kotlin syntax formatting alongside these checks. The adapter does not
 kotlinr scripts/integration.main.kts
 ```
 
-Tested with Kotlin Toolchain 0.13.0 (Kotlin 2.4.20, JDK 25). The plugin follows toolchain
+Tested with Kotlin Toolchain 0.14.1 (Kotlin 2.4.20, JDK 25). The plugin follows toolchain
 compiler/JDK defaults. Its module declares Spotless and the SLF4J runtime it needs;
 consumers do not configure those dependencies. The script needs a Kotlin script runner
 and JDK 25. CI runs the same unit and integration checks on Linux, macOS and Windows.
