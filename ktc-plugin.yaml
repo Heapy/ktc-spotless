@@ -2,4 +2,5 @@ schemaVersion: 1
 plugins:
   spotless:
     module: plugins/spotless
+    testedKtcVersions: ["0.14.1", "0.15.0"]
     licenseFiles: [LICENSE]
